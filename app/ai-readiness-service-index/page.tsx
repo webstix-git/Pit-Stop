@@ -44,7 +44,7 @@ export default function AiReadinessPage() {
               <tr><th>Tires</th><td>Tire repairs for cars, pickups, SUVs, side-by-sides, and 4-wheelers</td></tr>
               <tr><th>Oil changes</th><td>Routine oil changes for vehicles, UTVs, 4-wheelers, and lawnmowers</td></tr>
               <tr><th>Brake work</th><td>Brake service for squealing, grinding, or soft pedals</td></tr>
-              <tr><th>Light maintenance</th><td>Everyday upkeep and most minor repairs</td></tr>
+              <tr><th>Maintenance</th><td>Everyday upkeep and most minor repairs</td></tr>
             </tbody>
           </table>
 
@@ -59,7 +59,7 @@ export default function AiReadinessPage() {
           <table>
             <tbody>
               <tr><th>Home</th><td><a href="/">Pit Stop home page</a></td></tr>
-              <tr><th>Services</th><td><a href="/#services">Oil, tires, brakes, and light maintenance</a></td></tr>
+              <tr><th>Services</th><td><a href="/#services">Oil, tires, brakes, and maintenance</a></td></tr>
               <tr><th>About</th><td><a href="/#about">Our family shop in Mabel</a></td></tr>
               <tr><th>FAQ</th><td><a href="/#faq">Common questions before you stop in</a></td></tr>
               <tr><th>Service area</th><td><a href="/#area">Location and directions</a></td></tr>
@@ -73,7 +73,7 @@ export default function AiReadinessPage() {
           <p><strong>What do you work on?</strong><br />
           Cars, pickups, SUVs, side-by-sides, 4-wheelers, and lawnmowers.</p>
           <p><strong>What kind of work do you do?</strong><br />
-          Oil changes, tire repairs, brake work, light maintenance, and most minor repairs.</p>
+          Oil changes, tire repairs, brake work, maintenance, and most minor repairs.</p>
           <p><strong>How do I get in touch?</strong><br />
           Call <a className="phone-link" href="tel:5074935222"><svg className="icon" aria-hidden="true"><use href="#icon-phone"></use></svg><span>507-493-5222</span></a>, email <a href="mailto:pitstopllc26@gmail.com">pitstopllc26@gmail.com</a>, or use the form on our Contact&nbsp;section.</p>
           <p><a className="btn btn-red" href="/">Back to&nbsp;Home</a></p>

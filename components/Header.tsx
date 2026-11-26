@@ -7,7 +7,7 @@ const SERVICE_LINKS = [
   { id: "service-tires", label: "Tires" },
   { id: "service-oil", label: "Oil Change" },
   { id: "service-brakes", label: "Brake Work" },
-  { id: "service-maintenance", label: "Light Maintenance" },
+  { id: "service-maintenance", label: "Maintenance" },
   { id: "vehicles", label: "What We Service" },
 ] as const;
 
@@ -144,8 +144,12 @@ export default function Header() {
     const header = document.getElementById("site-header");
     if (!header) return;
 
-    const stickyAt = 40;
+    // Hysteresis avoids flicker/shake when scrolling slowly near the threshold
+    const STICKY_ON = 72;
+    const STICKY_OFF = 24;
     let lastY = window.scrollY;
+    let stickyState = false;
+    let raf = 0;
 
     const updateActiveSection = () => {
       if (!isHome) return;
@@ -161,12 +165,17 @@ export default function Header() {
       if (nextActive === "vehicles" || nextActive.startsWith("service-")) {
         nextActive = "services";
       }
-      setActiveId(nextActive);
+      setActiveId((prev) => (prev === nextActive ? prev : nextActive));
     };
 
-    const onScroll = () => {
+    const applyScrollState = () => {
+      raf = 0;
       const y = window.scrollY;
-      setSticky(y > stickyAt);
+
+      if (!stickyState && y > STICKY_ON) stickyState = true;
+      else if (stickyState && y < STICKY_OFF) stickyState = false;
+      setSticky((prev) => (prev === stickyState ? prev : stickyState));
+
       if (isHome) {
         updateActiveSection();
       } else {
@@ -176,21 +185,30 @@ export default function Header() {
       const delta = y - lastY;
       if (Math.abs(delta) > 6) {
         const pastHero = y > 160;
-        setShowMobileCall(pastHero && delta > 0);
+        setShowMobileCall((prev) => {
+          const next = pastHero && delta > 0;
+          return prev === next ? prev : next;
+        });
         lastY = y;
       } else if (y <= 160) {
-        setShowMobileCall(false);
+        setShowMobileCall((prev) => (prev ? false : prev));
         lastY = y;
       }
     };
 
+    const onScroll = () => {
+      if (raf) return;
+      raf = window.requestAnimationFrame(applyScrollState);
+    };
+
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", updateActiveSection);
-    onScroll();
+    applyScrollState();
 
     return () => {
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", updateActiveSection);
+      if (raf) window.cancelAnimationFrame(raf);
     };
   }, [isHome]);
 

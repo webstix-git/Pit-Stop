@@ -23,7 +23,7 @@ export default function HomePage() {
             <span>Oil changes</span><span className="marquee-sep">/</span>
             <span>Tire repairs</span><span className="marquee-sep">/</span>
             <span>Brake work</span><span className="marquee-sep">/</span>
-            <span>Light maintenance</span>
+            <span>Maintenance</span>
           </div>
         </div>
       </div>
@@ -58,7 +58,7 @@ export default function HomePage() {
             </div>
           </article>
           <article className="vehicle-card">
-            <img src="/assets/utv.jpg" alt="Side-by-side" />
+            <img src="/assets/utv.jpg" alt="Blue Polaris Ranger side-by-side" />
             <div className="vehicle-label">
               <span className="vehicle-name">Side-by-sides</span>
             </div>
@@ -70,7 +70,7 @@ export default function HomePage() {
             </div>
           </article>
           <article className="vehicle-card">
-            <img src="/assets/lawnmowers.jpg" alt="Walk-behind lawnmower on a lawn" />
+            <img src="/assets/lawnmowers.jpg" alt="Riding lawnmower on a grassy field" />
             <div className="vehicle-label">
               <span className="vehicle-name">Lawnmowers</span>
             </div>
@@ -130,14 +130,14 @@ export default function HomePage() {
           </article>
           <article className="service-card" id="service-maintenance">
             <div className="service-media">
-              <img src="/assets/maintenance.jpg" alt="Mechanic performing light maintenance under the hood" />
+              <img src="/assets/maintenance.jpg" alt="Mechanic performing maintenance under the hood" />
             </div>
             <div className="service-body">
               <div className="service-top">
                 <span className="service-num">4</span>
                 <span className="service-tag">Everything we&nbsp;service</span>
               </div>
-              <h3>Light maintenance</h3>
+              <h3>Maintenance</h3>
               <p>Filters, fluids, belts and the little jobs that keep everything running smoothly. If it&apos;s on your list, ask&nbsp;us.</p>
             </div>
           </article>
@@ -214,7 +214,7 @@ export default function HomePage() {
             </figcaption>
             <div className="review-body">
               <div className="review-stars">★★★★★</div>
-              <blockquote>Because of BP gas stations using green nozzles for gas instead of diesel we put gas in our diesel truck. Duane came to our rescue on a late Friday afternoon. He towed us to his garage and spent 4 hours working on our truck. He was very professional, skilled and thoughtful. He did this all during a cold hard driving rain. We are very thankful to him. Highly&nbsp;recommend.</blockquote>
+              <blockquote>Because of BP gas stations using green nozzles for gas instead of diesel we put gas in our diesel truck. Pit Stop came to our rescue on a late Friday afternoon. He towed us to his garage and spent 4 hours working on our truck. He was very professional, skilled and thoughtful. He did this all during a cold hard driving rain. We are very thankful to him. Highly&nbsp;recommend.</blockquote>
             </div>
           </figure>
           <figure className="review-card">
@@ -466,7 +466,7 @@ export default function HomePage() {
           </div>
           <div className="faq-item">
             <h3 className="faq-q">What kind of work do you&nbsp;do?</h3>
-            <p className="faq-a">Oil changes, tire repairs, brake work, light maintenance and most minor repairs. If you&apos;re unsure, we&apos;re glad to talk it&nbsp;through.</p>
+            <p className="faq-a">Oil changes, tire repairs, brake work, maintenance and most minor repairs. If you&apos;re unsure, we&apos;re glad to talk it&nbsp;through.</p>
           </div>
           <div className="faq-item">
             <h3 className="faq-q">What if I&apos;m not sure you can fix&nbsp;it?</h3>
