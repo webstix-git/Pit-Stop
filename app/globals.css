@@ -1320,6 +1320,11 @@ h3 {
   text-transform: uppercase;
 }
 .form-submit:hover { background: var(--red-hot); }
+.form-submit:disabled {
+  opacity: 0.7;
+  cursor: wait;
+  pointer-events: none;
+}
 
 .area-footer-sep {
   height: 1px;
@@ -1481,9 +1486,17 @@ h3 {
   display: flex;
   align-items: flex-end;
 }
+.page-hero--compact {
+  min-height: 220px;
+  height: 220px;
+}
 .page-hero .container {
   padding-top: 48px;
   padding-bottom: 48px;
+}
+.page-hero--compact .container {
+  padding-top: 28px;
+  padding-bottom: 28px;
 }
 .page-hero .eyebrow { margin-bottom: 18px; }
 .page-hero h1 {
@@ -2046,9 +2059,17 @@ h3 {
   }
 
   .page-hero { min-height: 320px; height: auto; }
+  .page-hero--compact {
+    min-height: 160px;
+    height: auto;
+  }
   .page-hero .container {
     padding-top: 48px;
     padding-bottom: 36px;
+  }
+  .page-hero--compact .container {
+    padding-top: 24px;
+    padding-bottom: 24px;
   }
 
   #top,

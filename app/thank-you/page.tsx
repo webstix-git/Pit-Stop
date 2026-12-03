@@ -12,7 +12,7 @@ export const metadata = buildPageMetadata({
 export default function ThankYouPage() {
   return (
 <main>
-    <section className="page-hero">
+    <section className="page-hero page-hero--compact">
       <div className="container">
         <div className="eyebrow">Contact</div>
         <h1>Thank&nbsp;you</h1>
