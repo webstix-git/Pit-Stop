@@ -1558,6 +1558,12 @@ h3 {
   color: var(--ink);
 }
 .thank-you-panel p { color: #4A4D52; margin: 0; }
+.thank-you-panel .thank-you-lead {
+  font-size: clamp(28px, 3.4vw, 42px);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--ink);
+}
 .page-content .prose {
   max-width: 820px;
   display: flex;
@@ -1721,6 +1727,28 @@ h3 {
   .container {
     padding-left: var(--container-pad);
     padding-right: var(--container-pad);
+  }
+  .hero h1,
+  .page-hero h1,
+  .status-card h1 {
+    line-height: 1.05;
+  }
+  h2,
+  .thank-you-panel h2,
+  .page-content h2,
+  .area h2,
+  #about h2 {
+    line-height: 1.1;
+  }
+  h3,
+  .why-card h3,
+  .contact-form h3,
+  .page-content h3,
+  .faq-q {
+    line-height: 1.2;
+  }
+  .contact-phone {
+    line-height: 1.15;
   }
 
   .header-hours-bar {
@@ -2206,6 +2234,12 @@ h3 {
   }
   .hero h1 {
     font-size: clamp(36px, 11vw, 52px);
+    line-height: 1.08;
+  }
+  h2,
+  .thank-you-panel h2,
+  .page-content h2 {
+    line-height: 1.15;
   }
   .reviews-grid { grid-template-columns: 1fr; }
   .footer-brand img {

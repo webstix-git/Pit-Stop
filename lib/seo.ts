@@ -15,8 +15,8 @@ export function buildPageMetadata({
   description,
   path,
   absoluteTitle = false,
-  index = true,
-  follow = true,
+  index = false,
+  follow = false,
 }: PageSeoInput): Metadata {
   const url = absoluteUrl(path);
   const fullTitle = absoluteTitle
@@ -39,9 +39,7 @@ export function buildPageMetadata({
       googleBot: {
         index,
         follow,
-        "max-image-preview": "large",
-        "max-snippet": -1,
-        "max-video-preview": -1,
+        noimageindex: true,
       },
     },
     openGraph: {

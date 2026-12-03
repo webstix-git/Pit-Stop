@@ -14,8 +14,7 @@ const nextConfig: NextConfig = {
         headers: [
           {
             key: "X-Robots-Tag",
-            value:
-              "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+            value: "noindex, nofollow, noimageindex",
           },
           {
             key: "Strict-Transport-Security",
@@ -28,15 +27,6 @@ const nextConfig: NextConfig = {
           {
             key: "Referrer-Policy",
             value: "strict-origin-when-cross-origin",
-          },
-        ],
-      },
-      {
-        source: "/thank-you",
-        headers: [
-          {
-            key: "X-Robots-Tag",
-            value: "noindex, nofollow",
           },
         ],
       },
