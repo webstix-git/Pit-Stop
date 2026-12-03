@@ -538,7 +538,8 @@ h3 {
 .service-card:hover { background: var(--bg-3); }
 .service-link {
   display: inline-block;
-  margin-top: 14px;
+  margin-top: auto;
+  padding-top: 14px;
   color: var(--red);
   font-size: 15px;
   font-weight: 700;
