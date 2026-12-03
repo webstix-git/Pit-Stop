@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 
@@ -244,7 +245,7 @@ export default function Header() {
         </div>
         <div className="container header-inner">
           <a href={linkHref("top")} className="logo-link">
-            <img src="/assets/logo.png" alt="Pit Stop logo" />
+            <Image src="/assets/logo.png" alt="Pit Stop logo" width={200} height={200} priority />
           </a>
 
           <div className="header-main">

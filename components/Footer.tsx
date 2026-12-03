@@ -1,3 +1,4 @@
+import Image from "next/image";
 import PaymentIcons from "./PaymentIcons";
 
 export default function Footer() {
@@ -6,7 +7,9 @@ export default function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div className="footer-brand">
-            <img src="/assets/logo.png" alt="Pit Stop logo" />
+            <a href="/#top" aria-label="Pit Stop home">
+              <Image src="/assets/logo.png" alt="Pit Stop logo" width={200} height={200} />
+            </a>
           </div>
 
           <div className="footer-col footer-col-contact">
@@ -45,6 +48,9 @@ export default function Footer() {
           <div className="footer-col footer-col-links">
             <h4>Quick links</h4>
             <ul>
+              <li>
+                <a href="/#vehicles">What We Service</a>
+              </li>
               <li>
                 <a href="/#services">Services</a>
               </li>

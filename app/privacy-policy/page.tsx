@@ -83,13 +83,19 @@ export default function PrivacyPolicyPage() {
           <h2>Changes to This Policy</h2>
           <p>We may update this policy from time to time. The "Last updated" date shows when it was last&nbsp;changed.</p>
 
+          <h2>Related Policies</h2>
+          <p>Also see our <a href="/ai-policy">AI Policy</a> and <a href="/ai-readiness-service-index">AI Readiness Service Index</a> for how we describe our shop and services&nbsp;online.</p>
+
           <h2>Contact Us</h2>
           <p>If you have questions about this policy or your information, contact&nbsp;us:</p>
           <p><strong>Pit Stop LLC</strong><br />
           <a className="address-block" href="https://www.google.com/maps/dir/?api=1&destination=102+W+Prairie+Ave+Mabel+MN+55954" target="_blank" rel="noopener noreferrer">102 W Prairie Ave.<br />Mabel, MN&nbsp;55954</a><br />
           <a className="phone-link" href="tel:5074935222"><svg className="icon" aria-hidden="true"><use href="#icon-phone"></use></svg><span>507-493-5222</span></a><br />
           <a href="mailto:pitstopllc26@gmail.com">pitstopllc26@gmail.com</a></p>
-          <p><a className="btn btn-red" href="/">Back to&nbsp;Home</a></p>
+          <p>
+            <a className="btn btn-red" href="/">Back to&nbsp;Home</a>{" "}
+            <a className="btn btn-cream" href="/#contact">Contact&nbsp;Us</a>
+          </p>
         </div>
       </div>
     </section>

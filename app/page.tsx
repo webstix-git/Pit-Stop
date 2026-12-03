@@ -1,3 +1,4 @@
+import Image from "next/image";
 import ContactForm from "../components/ContactForm";
 import PaymentIcons from "../components/PaymentIcons";
 import JsonLd from "@/components/JsonLd";
@@ -18,7 +19,14 @@ export default function HomePage() {
 <JsonLd data={faqSchema()} />
 <main id="top">
     <section className="hero" data-screen-label="Hero" aria-label="Hero">
-      <img className="hero-media" src="/assets/hero.png" alt="Pit Stop shop, 102 W Prairie Ave., Mabel" />
+      <Image
+        className="hero-media"
+        src="/assets/hero.jpg"
+        alt="Pit Stop shop, 102 W Prairie Ave., Mabel"
+        fill
+        priority
+        sizes="100vw"
+      />
       <div className="hero-grad-y" aria-hidden="true"></div>
       <div className="hero-grad-x" aria-hidden="true"></div>
       <div className="container hero-content">
@@ -52,42 +60,42 @@ export default function HomePage() {
           <p className="section-intro vehicles-intro">If it rolls, rides or mows, there&apos;s a good chance we can help. Not sure? Give us a call and we&apos;ll tell you&nbsp;honestly.</p>
         </div>
         <div className="vehicles-grid">
-          <article className="vehicle-card">
-            <img src="/assets/cars.jpg" alt="Cars lined up at a service lot" />
+          <a className="vehicle-card" href="#services">
+            <Image src="/assets/cars.jpg" alt="Cars lined up at a service lot" fill sizes="(max-width: 900px) 50vw, 33vw" />
             <div className="vehicle-label">
               <span className="vehicle-name">Cars</span>
             </div>
-          </article>
-          <article className="vehicle-card">
-            <img src="/assets/pickups.jpg" alt="White pickup truck" />
+          </a>
+          <a className="vehicle-card" href="#services">
+            <Image src="/assets/pickups.jpg" alt="White pickup truck" fill sizes="(max-width: 900px) 50vw, 33vw" />
             <div className="vehicle-label">
               <span className="vehicle-name">Pickups</span>
             </div>
-          </article>
-          <article className="vehicle-card">
-            <img src="/assets/suvs.jpg" alt="Blue SUV parked outdoors" />
+          </a>
+          <a className="vehicle-card" href="#services">
+            <Image src="/assets/suvs.jpg" alt="Blue SUV parked outdoors" fill sizes="(max-width: 900px) 50vw, 33vw" />
             <div className="vehicle-label">
               <span className="vehicle-name">SUVs</span>
             </div>
-          </article>
-          <article className="vehicle-card">
-            <img src="/assets/utv.jpg" alt="Blue Polaris Ranger side-by-side" />
+          </a>
+          <a className="vehicle-card" href="#services">
+            <Image src="/assets/utv.jpg" alt="Blue Polaris Ranger side-by-side" fill sizes="(max-width: 900px) 50vw, 33vw" />
             <div className="vehicle-label">
               <span className="vehicle-name">Side-by-sides</span>
             </div>
-          </article>
-          <article className="vehicle-card">
-            <img src="/assets/4-wheelers.jpg" alt="Red 4-wheelers on sand" />
+          </a>
+          <a className="vehicle-card" href="#services">
+            <Image src="/assets/4-wheelers.jpg" alt="Red 4-wheelers on sand" fill sizes="(max-width: 900px) 50vw, 33vw" />
             <div className="vehicle-label">
               <span className="vehicle-name">4-wheelers</span>
             </div>
-          </article>
-          <article className="vehicle-card">
-            <img src="/assets/lawnmowers.jpg" alt="Riding lawnmower on a grassy field" />
+          </a>
+          <a className="vehicle-card" href="#services">
+            <Image src="/assets/lawnmowers.jpg" alt="Riding lawnmower on a grassy field" fill sizes="(max-width: 900px) 50vw, 33vw" />
             <div className="vehicle-label">
               <span className="vehicle-name">Lawnmowers</span>
             </div>
-          </article>
+          </a>
         </div>
       </div>
     </section>
@@ -104,7 +112,7 @@ export default function HomePage() {
         <div className="services-grid">
           <article className="service-card" id="service-tires">
             <div className="service-media">
-              <img src="/assets/car-tire.jpg" alt="Mechanic handling a car tire" />
+              <Image src="/assets/car-tire.jpg" alt="Mechanic handling a car tire" fill sizes="(max-width: 900px) 100vw, 25vw" />
             </div>
             <div className="service-body">
               <div className="service-top">
@@ -113,11 +121,12 @@ export default function HomePage() {
               </div>
               <h3>Tires</h3>
               <p>Flat, soft or slowly losing air? We can patch and repair tires on cars, pickups, SUVs, side-by-sides and&nbsp;4-wheelers.</p>
+              <a className="service-link" href="#contact">Ask about tire service</a>
             </div>
           </article>
           <article className="service-card" id="service-oil">
             <div className="service-media">
-              <img src="/assets/oil-change.jpg" alt="Mechanic pouring fresh oil during an oil change" />
+              <Image src="/assets/oil-change.jpg" alt="Mechanic pouring fresh oil during an oil change" fill sizes="(max-width: 900px) 100vw, 25vw" />
             </div>
             <div className="service-body">
               <div className="service-top">
@@ -126,11 +135,12 @@ export default function HomePage() {
               </div>
               <h3>Oil changes</h3>
               <p>Fresh oil for the car you drive every day, the side-by-side you take out on weekends and the mower that keeps the lawn in&nbsp;shape.</p>
+              <a className="service-link" href="#contact">Ask about an oil change</a>
             </div>
           </article>
           <article className="service-card" id="service-brakes">
             <div className="service-media">
-              <img src="/assets/brake-work.jpg" alt="Mechanic installing a brake caliper" />
+              <Image src="/assets/brake-work.jpg" alt="Mechanic installing a brake caliper" fill sizes="(max-width: 900px) 100vw, 25vw" />
             </div>
             <div className="service-body">
               <div className="service-top">
@@ -139,11 +149,12 @@ export default function HomePage() {
               </div>
               <h3>Brake work</h3>
               <p>Hearing a squeal, a grind or feeling a soft pedal? Bring it in. We&apos;ll check it out and tell you what we&nbsp;find.</p>
+              <a className="service-link" href="#contact">Ask about brake work</a>
             </div>
           </article>
           <article className="service-card" id="service-maintenance">
             <div className="service-media">
-              <img src="/assets/maintenance.jpg" alt="Mechanic performing maintenance under the hood" />
+              <Image src="/assets/maintenance.jpg" alt="Mechanic performing maintenance under the hood" fill sizes="(max-width: 900px) 100vw, 25vw" />
             </div>
             <div className="service-body">
               <div className="service-top">
@@ -152,6 +163,7 @@ export default function HomePage() {
               </div>
               <h3>Maintenance</h3>
               <p>Filters, fluids, belts and the little jobs that keep everything running smoothly. If it&apos;s on your list, ask&nbsp;us.</p>
+              <a className="service-link" href="#contact">Ask about maintenance</a>
             </div>
           </article>
         </div>
@@ -187,8 +199,8 @@ export default function HomePage() {
       <div className="container about-grid">
         <div className="about-photo-wrap">
           <div className="about-corner" aria-hidden="true"></div>
-          <img className="about-photo" src="/assets/family.jpg" alt="The family behind Pit Stop" />
-          <img className="about-photo-secondary" src="/assets/kaiser.jpg" alt="Lifted GMC Sierra at Pit Stop" />
+          <Image className="about-photo" src="/assets/family.jpg" alt="The family behind Pit Stop" width={560} height={700} sizes="(max-width: 900px) 100vw, 560px" />
+          <Image className="about-photo-secondary" src="/assets/kaiser.jpg" alt="Lifted GMC Sierra at Pit Stop" width={560} height={350} sizes="(max-width: 900px) 100vw, 560px" />
           <div className="about-badge">
             <span>Established</span>
             <span>2026</span>
@@ -199,7 +211,8 @@ export default function HomePage() {
           <h2>A family shop in&nbsp;Mabel</h2>
           <p>We opened Pit Stop in 2026 so neighbors around Mabel would have one friendly place for the car, the pickup, the side-by-side and the&nbsp;mower.</p>
           <p>We run a small-town shop the way it should feel: honest conversation, careful work and a fair bill. You&apos;re always welcome to stop in with questions. Keeping your equipment ready shouldn&apos;t be a hassle, and we work hard to keep it that&nbsp;way.</p>
-          <p>Not sure if we can help with what you&apos;ve got? Just ask. We&apos;re here for maintenance and most repair needs when we can take them on, and if we can&apos;t, we&apos;ll tell you straight. We take pride in reliable service and a personal experience that makes looking after your vehicles and equipment a little&nbsp;easier.</p>
+          <p>Not sure if we can help with what you&apos;ve got? Just ask. We&apos;re here for <a href="#services">maintenance and most repair needs</a> when we can take them on, and if we can&apos;t, we&apos;ll tell you straight. We take pride in reliable service and a personal experience that makes looking after your vehicles and equipment a little&nbsp;easier.</p>
+          <p><a className="btn btn-red" href="#contact">Get in&nbsp;touch</a></p>
         </div>
       </div>
     </section>
@@ -466,20 +479,23 @@ export default function HomePage() {
               <span>507-493-5222</span>
             </a>
             . We&apos;re happy to&nbsp;help.</p>
-          <img
+          <Image
             className="faq-visual"
             src="/assets/faq-utv.jpg"
             alt="Customer in a blue Polaris RZR UTV"
+            width={420}
+            height={280}
+            sizes="(max-width: 900px) 100vw, 420px"
           />
         </div>
         <div className="faq-list">
           <div className="faq-item">
             <h3 className="faq-q">What do you work&nbsp;on?</h3>
-            <p className="faq-a">Cars, pickups, SUVs, side-by-sides, 4-wheelers and&nbsp;lawnmowers.</p>
+            <p className="faq-a"><a href="#vehicles">Cars, pickups, SUVs, side-by-sides, 4-wheelers and&nbsp;lawnmowers</a>.</p>
           </div>
           <div className="faq-item">
             <h3 className="faq-q">What kind of work do you&nbsp;do?</h3>
-            <p className="faq-a">Oil changes, tire repairs, brake work, maintenance and most minor repairs. If you&apos;re unsure, we&apos;re glad to talk it&nbsp;through.</p>
+            <p className="faq-a"><a href="#services">Oil changes, tire repairs, brake work, maintenance and most minor repairs</a>. If you&apos;re unsure, we&apos;re glad to talk it&nbsp;through.</p>
           </div>
           <div className="faq-item">
             <h3 className="faq-q">What if I&apos;m not sure you can fix&nbsp;it?</h3>

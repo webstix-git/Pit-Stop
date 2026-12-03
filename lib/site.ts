@@ -29,7 +29,7 @@ export const site = {
     "https://www.facebook.com/profile.php?id=61589255056547",
     "https://www.google.com/maps/place/Pit+Stop/@43.5223361,-91.7702188,17z",
   ],
-  ogImage: "/assets/hero.png",
+  ogImage: "/assets/hero.jpg",
   logo: "/assets/logo.png",
 } as const;
 
