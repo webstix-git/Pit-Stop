@@ -175,7 +175,7 @@ export default function HomePage() {
         <div className="about-photo-wrap">
           <div className="about-corner" aria-hidden="true"></div>
           <img className="about-photo" src="/assets/family.jpg" alt="The family behind Pit Stop" />
-          <img className="about-photo-secondary" src="/assets/utv.jpg" alt="Blue side-by-side serviced at Pit Stop" />
+          <img className="about-photo-secondary" src="/assets/kaiser.jpg" alt="Lifted GMC Sierra at Pit Stop" />
           <div className="about-badge">
             <span>Established</span>
             <span>2026</span>
