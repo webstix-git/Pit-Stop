@@ -30,6 +30,10 @@ export default function SiteMapPage() {
         <section className="page-hero page-hero--compact">
           <div className="container">
             <h1>Site&nbsp;Map</h1>
+            <p>
+              Browse the site pages and services below to find what you
+              need.
+            </p>
           </div>
         </section>
         <div className="page-breadcrumb-bar">
@@ -42,10 +46,6 @@ export default function SiteMapPage() {
         <section className="page-content">
           <div className="container">
             <div className="prose sitemap-prose">
-              <p>
-                Browse the site pages and services below to find what you
-                need.
-              </p>
               <SiteMapLists />
             </div>
           </div>

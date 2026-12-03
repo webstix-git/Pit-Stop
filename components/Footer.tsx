@@ -107,13 +107,13 @@ export default function Footer() {
         <div className="footer-bottom" id="footer-bottom">
           <span>© 2026 Pit Stop&nbsp;LLC</span>
           <span className="footer-pipe" aria-hidden="true">|</span>
+          <a href="/site-map">Site Map</a>
+          <span className="footer-pipe" aria-hidden="true">|</span>
           <a href="/privacy-policy">Privacy Policy</a>
           <span className="footer-pipe" aria-hidden="true">|</span>
           <a href="/ai-policy">AI Policy</a>
           <span className="footer-pipe" aria-hidden="true">|</span>
           <a href="/ai-readiness-service-index">AI Readiness Service Index</a>
-          <span className="footer-pipe" aria-hidden="true">|</span>
-          <a href="/site-map">Site Map</a>
         </div>
       </div>
     </footer>
