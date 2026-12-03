@@ -1,8 +1,21 @@
 import ContactForm from "../components/ContactForm";
 import PaymentIcons from "../components/PaymentIcons";
+import JsonLd from "@/components/JsonLd";
+import { faqSchema } from "@/lib/schema";
+import { buildPageMetadata } from "@/lib/seo";
+import { pages } from "@/lib/site";
+
+export const metadata = buildPageMetadata({
+  title: pages.home.title,
+  description: pages.home.description,
+  path: pages.home.path,
+  absoluteTitle: true,
+});
 
 export default function HomePage() {
   return (
+<>
+<JsonLd data={faqSchema()} />
 <main id="top">
     <section className="hero" data-screen-label="Hero" aria-label="Hero">
       <img className="hero-media" src="/assets/hero.png" alt="Pit Stop shop, 102 W Prairie Ave., Mabel" />
@@ -501,5 +514,6 @@ export default function HomePage() {
 
     <div className="area-footer-sep" aria-hidden="true"></div>
   </main>
+</>
   );
 }

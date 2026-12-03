@@ -9,7 +9,7 @@ export default function Footer() {
             <img src="/assets/logo.png" alt="Pit Stop logo" />
           </div>
 
-          <div className="footer-col">
+          <div className="footer-col footer-col-contact">
             <h4>Contact</h4>
             <div className="footer-contact-list">
               <a className="phone-link" href="tel:5074935222">
@@ -42,7 +42,7 @@ export default function Footer() {
             </div>
           </div>
 
-          <div className="footer-col">
+          <div className="footer-col footer-col-links">
             <h4>Quick links</h4>
             <ul>
               <li>

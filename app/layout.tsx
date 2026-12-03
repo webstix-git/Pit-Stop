@@ -3,15 +3,80 @@ import IconSprites from "@/components/IconSprites";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollTop from "@/components/ScrollTop";
+import JsonLd from "@/components/JsonLd";
+import { organizationSchema, websiteSchema } from "@/lib/schema";
+import { absoluteUrl, pages, site } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Pit Stop · Automotive & Equipment Maintenance · Mabel, MN",
-  description:
-    "A friendly family shop in Mabel, MN for oil changes, tire repairs, brake work and maintenance on cars, pickups, SUVs, side-by-sides, 4-wheelers and lawnmowers.",
-  appleWebApp: {
-    title: "Pit Stop",
+  metadataBase: new URL(site.url),
+  title: {
+    default: pages.home.title,
+    template: `%s | ${site.name} Mabel, MN`,
   },
+  description: pages.home.description,
+  applicationName: site.name,
+  keywords: [
+    "Pit Stop Mabel MN",
+    "oil change Mabel",
+    "tire repair Mabel Minnesota",
+    "brake work Mabel",
+    "UTV service Mabel",
+    "lawnmower maintenance Mabel",
+    "auto repair Fillmore County",
+  ],
+  authors: [{ name: site.legalName }],
+  creator: site.legalName,
+  publisher: site.legalName,
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
+  alternates: {
+    canonical: absoluteUrl("/"),
+    languages: {
+      "en-US": absoluteUrl("/"),
+      "x-default": absoluteUrl("/"),
+    },
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: absoluteUrl("/"),
+    siteName: site.name,
+    title: pages.home.title,
+    description: pages.home.description,
+    images: [
+      {
+        url: site.ogImage,
+        width: 1200,
+        height: 630,
+        alt: "Pit Stop shop at 102 W Prairie Ave., Mabel, MN",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: pages.home.title,
+    description: pages.home.description,
+    images: [site.ogImage],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  appleWebApp: {
+    title: site.name,
+  },
+  category: "automotive",
 };
 
 export default function RootLayout({
@@ -22,6 +87,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
+        <JsonLd data={[organizationSchema(), websiteSchema()]} />
         <IconSprites />
         <Header />
         {children}

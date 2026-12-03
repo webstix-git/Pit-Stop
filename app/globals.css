@@ -192,6 +192,9 @@ ul { list-style: none; }
   white-space: nowrap;
   color: var(--cream);
 }
+.header-hours-bar {
+  display: none;
+}
 .site-nav {
   display: flex;
   align-items: center;
@@ -1694,11 +1697,36 @@ h3 {
     padding-right: var(--container-pad);
   }
 
+  .header-hours-bar {
+    display: block;
+    width: 100%;
+    background: rgba(14, 15, 17, 0.96);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .header-hours-bar .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .header-hours-bar .header-hours {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-align: center;
+    white-space: normal;
+    line-height: 1.35;
+  }
+  .site-header:not(.is-sticky):not(.is-static) .header-hours-bar {
+    background: rgba(14, 15, 17, 0.72);
+    backdrop-filter: blur(8px);
+  }
   .header-inner {
     align-items: center;
     gap: 14px 16px;
-    padding-top: 14px;
-    padding-bottom: 14px;
+    padding-top: 12px;
+    padding-bottom: 12px;
   }
   .site-header:not(.is-sticky):not(.is-static) {
     background: transparent;
@@ -1711,10 +1739,10 @@ h3 {
     margin-left: auto;
   }
   .logo-link img {
-    width: clamp(120px, 36vw, 160px);
+    width: clamp(96px, 22vw, 120px);
   }
   .site-header.is-sticky .logo-link img {
-    width: clamp(96px, 28vw, 128px);
+    width: clamp(84px, 20vw, 104px);
   }
   .mobile-nav-backdrop {
     display: block;
@@ -1792,23 +1820,6 @@ h3 {
   .mobile-nav-close span:last-child {
     transform: rotate(-45deg);
   }
-  .mobile-nav-meta {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--cream);
-  }
-  .mobile-nav-meta a {
-    color: var(--cream);
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    text-transform: none;
-    font-size: 18px;
-    width: fit-content;
-  }
-  .mobile-nav-meta a:hover { color: var(--red); }
   .mobile-nav-links {
     display: flex;
     flex-direction: column;
@@ -1870,8 +1881,8 @@ h3 {
     overflow: hidden;
   }
   .mobile-sticky-bar {
-    --sticky-bar-pad: 12px;
-    --sticky-btn-h: 48px;
+    --sticky-bar-pad: 14px;
+    --sticky-btn-h: 56px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -1881,7 +1892,7 @@ h3 {
     bottom: 0;
     z-index: 70;
     min-height: calc(var(--sticky-btn-h) + (var(--sticky-bar-pad) * 2) + env(safe-area-inset-bottom, 0px));
-    padding: var(--sticky-bar-pad) 72px calc(var(--sticky-bar-pad) + env(safe-area-inset-bottom, 0px)) 16px;
+    padding: var(--sticky-bar-pad) 80px calc(var(--sticky-bar-pad) + env(safe-area-inset-bottom, 0px)) 20px;
     background: var(--cream);
     border-top: 1px solid rgba(14, 15, 17, 0.1);
     box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.12);
@@ -1899,21 +1910,22 @@ h3 {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 0.45em;
+    gap: 0.5em;
+    width: min(100%, 420px);
     height: var(--sticky-btn-h);
     background: var(--red);
     color: #fff;
-    padding: 0 22px;
+    padding: 0 28px;
     font-weight: 700;
-    font-size: 15px;
+    font-size: 17px;
     letter-spacing: 0.04em;
-    clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+    clip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
     white-space: nowrap;
   }
   .mobile-sticky-call:hover { background: var(--red-hot); color: #fff; }
   .mobile-sticky-call .icon {
-    width: 16px;
-    height: 16px;
+    width: 18px;
+    height: 18px;
   }
   .scroll-top {
     right: 16px;
@@ -1922,14 +1934,14 @@ h3 {
     height: 48px;
   }
   body.has-mobile-call .scroll-top {
-    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    bottom: calc(14px + env(safe-area-inset-bottom, 0px));
     right: 16px;
     width: 48px;
     height: 48px;
     z-index: 72;
   }
   body.has-mobile-call .site-footer {
-    padding-bottom: 112px;
+    padding-bottom: 124px;
   }
   .footer-bottom {
     justify-content: center;
@@ -1942,7 +1954,7 @@ h3 {
     min-height: 560px;
   }
   .hero-content {
-    padding-top: 170px;
+    padding-top: 188px;
     padding-bottom: 40px;
     gap: 24px;
   }
@@ -2022,7 +2034,7 @@ h3 {
 
   .page-hero { min-height: 320px; height: auto; }
   .page-hero .container {
-    padding-top: 36px;
+    padding-top: 48px;
     padding-bottom: 36px;
   }
 
@@ -2039,13 +2051,91 @@ h3 {
   #reviews,
   #area,
   #contact {
-    scroll-margin-top: 88px;
+    scroll-margin-top: 120px;
   }
 }
 
 @media (max-width: 1100px) {
   .hero-content {
     padding-top: 220px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .site-header.is-sticky .logo-link img {
+    width: 90px;
+  }
+  .header-hours-bar .header-hours {
+    font-size: 16px;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "brand links"
+      "contact links"
+      "meta meta";
+    column-gap: 48px;
+    row-gap: 28px;
+    align-items: start;
+  }
+  .footer-brand {
+    grid-area: brand;
+  }
+  .footer-brand img {
+    width: 140px;
+    height: 140px;
+  }
+  .footer-col-contact {
+    grid-area: contact;
+  }
+  .footer-col-links {
+    grid-area: links;
+    align-self: start;
+  }
+  .footer-col-contact h4,
+  .footer-col-links h4 {
+    margin: 0 0 16px;
+  }
+  .footer-col-links ul {
+    gap: 16px;
+  }
+  .footer-contact-list {
+    gap: 16px;
+  }
+  .footer-col-links ul a,
+  .footer-contact-list a,
+  .footer-contact-list .footer-address {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+  .footer-meta {
+    grid-area: meta;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding-top: 0;
+    border-top: 0;
+  }
+  .mobile-sticky-bar {
+    --sticky-bar-pad: 16px;
+    --sticky-btn-h: 60px;
+    padding-left: 24px;
+    padding-right: 88px;
+  }
+  .mobile-sticky-call {
+    width: min(100%, 480px);
+    font-size: 18px;
+    padding: 0 32px;
+  }
+  .mobile-sticky-call .icon {
+    width: 20px;
+    height: 20px;
+  }
+  body.has-mobile-call .site-footer {
+    padding-bottom: 136px;
+  }
+  .hero-content {
+    padding-top: 190px;
   }
 }
 
@@ -2059,8 +2149,26 @@ h3 {
     gap: 10px 20px;
     padding: 16px 0;
   }
+  .header-hours-bar .container {
+    padding-top: 7px;
+    padding-bottom: 7px;
+  }
+  .header-hours-bar .header-hours {
+    font-size: 14px;
+  }
+  .mobile-sticky-bar {
+    --sticky-bar-pad: 12px;
+    --sticky-btn-h: 52px;
+    padding-left: 16px;
+    padding-right: 72px;
+  }
+  .mobile-sticky-call {
+    width: 100%;
+    font-size: 16px;
+    padding: 0 20px;
+  }
   .hero-content {
-    padding-top: 160px;
+    padding-top: 180px;
   }
   .hero h1 {
     font-size: clamp(36px, 11vw, 52px);

@@ -1,3 +1,14 @@
+import { buildPageMetadata } from "@/lib/seo";
+import { pages } from "@/lib/site";
+
+export const metadata = buildPageMetadata({
+  title: pages.notFound.title,
+  description: pages.notFound.description,
+  path: "/",
+  index: false,
+  follow: true,
+});
+
 export default function NotFoundPage() {
   return (
 <main>

@@ -1,11 +1,33 @@
-import type { Metadata } from "next";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import { buildPageMetadata } from "@/lib/seo";
+import { pages } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "AI Readiness Service Index | Pit Stop Mabel, MN",
-};
+export const metadata = buildPageMetadata({
+  title: pages.aiReadiness.title,
+  description: pages.aiReadiness.description,
+  path: pages.aiReadiness.path,
+});
 
 export default function AiReadinessPage() {
   return (
+<>
+<JsonLd
+  data={[
+    webPageSchema({
+      path: pages.aiReadiness.path,
+      title: `${pages.aiReadiness.title} | Pit Stop Mabel, MN`,
+      description: pages.aiReadiness.description,
+    }),
+    breadcrumbSchema([
+      { name: "Home", path: "/" },
+      {
+        name: "AI Readiness Service Index",
+        path: pages.aiReadiness.path,
+      },
+    ]),
+  ]}
+/>
 <main>
     <section className="page-hero">
       <div className="container">
@@ -81,5 +103,6 @@ export default function AiReadinessPage() {
       </div>
     </section>
   </main>
+</>
   );
 }

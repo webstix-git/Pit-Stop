@@ -237,6 +237,11 @@ export default function Header() {
   return (
     <>
       <header className={headerClass} id="site-header">
+        <div className="header-hours-bar" aria-label="Business hours">
+          <div className="container">
+            <span className="header-hours">{HOURS_LABEL}</span>
+          </div>
+        </div>
         <div className="container header-inner">
           <a href={linkHref("top")} className="logo-link">
             <img src="/assets/logo.png" alt="Pit Stop logo" />
@@ -300,9 +305,6 @@ export default function Header() {
               <span />
               <span />
             </button>
-          </div>
-          <div className="mobile-nav-meta">
-            <span>{HOURS_LABEL}</span>
           </div>
           <nav className="mobile-nav-links" aria-label="Mobile">
             <NavItems

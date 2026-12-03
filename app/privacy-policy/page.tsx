@@ -1,11 +1,30 @@
-import type { Metadata } from "next";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import { buildPageMetadata } from "@/lib/seo";
+import { pages } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy | Pit Stop Mabel, MN",
-};
+export const metadata = buildPageMetadata({
+  title: pages.privacyPolicy.title,
+  description: pages.privacyPolicy.description,
+  path: pages.privacyPolicy.path,
+});
 
 export default function PrivacyPolicyPage() {
   return (
+<>
+<JsonLd
+  data={[
+    webPageSchema({
+      path: pages.privacyPolicy.path,
+      title: `${pages.privacyPolicy.title} | Pit Stop Mabel, MN`,
+      description: pages.privacyPolicy.description,
+    }),
+    breadcrumbSchema([
+      { name: "Home", path: "/" },
+      { name: "Privacy Policy", path: pages.privacyPolicy.path },
+    ]),
+  ]}
+/>
 <main>
     <section className="page-hero">
       <div className="container">
@@ -75,5 +94,6 @@ export default function PrivacyPolicyPage() {
       </div>
     </section>
   </main>
+</>
   );
 }

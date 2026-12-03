@@ -1,8 +1,13 @@
-import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/seo";
+import { pages } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Thank You | Contact Pit Stop Mabel, MN",
-};
+export const metadata = buildPageMetadata({
+  title: pages.thankYou.title,
+  description: pages.thankYou.description,
+  path: pages.thankYou.path,
+  index: false,
+  follow: false,
+});
 
 export default function ThankYouPage() {
   return (
