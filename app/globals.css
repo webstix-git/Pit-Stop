@@ -185,7 +185,7 @@ ul { list-style: none; }
   transition: font-size 0.25s ease, gap 0.25s ease;
 }
 .site-header.is-sticky .header-top {
-  font-size: 15px;
+  font-size: 16px;
   gap: 8px 14px;
 }
 .header-hours {
@@ -207,7 +207,7 @@ ul { list-style: none; }
   transition: font-size 0.25s ease, gap 0.25s ease;
 }
 .site-header.is-sticky .site-nav {
-  font-size: 15px;
+  font-size: 18px;
   gap: 8px 28px;
 }
 .site-header.is-sticky .header-call {
