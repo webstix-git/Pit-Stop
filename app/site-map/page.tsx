@@ -47,6 +47,11 @@ export default function SiteMapPage() {
           <div className="container">
             <div className="prose sitemap-prose">
               <SiteMapLists />
+              <p>
+                <a className="btn btn-red" href="/">
+                  Back to&nbsp;Home
+                </a>
+              </p>
             </div>
           </div>
         </section>
