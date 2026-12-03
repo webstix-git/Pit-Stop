@@ -67,7 +67,13 @@ export const pages = {
   notFound: {
     title: "Page Not Found",
     description:
-      "That page could not be found. Return to Pit Stop in Mabel, MN for oil changes, tire repairs, brake work, and equipment maintenance.",
+      "The page you requested is unavailable or may have moved. Browse Pit Stop pages and services in Mabel, MN to continue.",
+  },
+  siteMap: {
+    path: "/site-map",
+    title: "Site Map",
+    description:
+      "Browse all Pit Stop pages and services in Mabel, MN—home, services, about, FAQ, contact, and more.",
   },
 } as const;
 

@@ -112,6 +112,8 @@ export default function Footer() {
           <a href="/ai-policy">AI Policy</a>
           <span className="footer-pipe" aria-hidden="true">|</span>
           <a href="/ai-readiness-service-index">AI Readiness Service Index</a>
+          <span className="footer-pipe" aria-hidden="true">|</span>
+          <a href="/site-map">Site Map</a>
         </div>
       </div>
     </footer>

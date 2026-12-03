@@ -1488,7 +1488,7 @@ h3 {
 }
 .page-hero--compact {
   min-height: 220px;
-  height: 220px;
+  height: auto;
 }
 .page-hero .container {
   padding-top: 48px;
@@ -1563,6 +1563,25 @@ h3 {
   font-weight: 800;
   line-height: 1.2;
   color: var(--ink);
+}
+.sitemap-prose {
+  max-width: 820px;
+}
+.sitemap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sitemap-list a {
+  color: var(--red);
+  font-size: 18px;
+  font-weight: 600;
+}
+.sitemap-list a:hover {
+  color: var(--red-hot);
 }
 .page-content .prose {
   max-width: 820px;
