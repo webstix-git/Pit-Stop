@@ -1299,6 +1299,10 @@ h3 {
   background: #fff;
   color: var(--ink);
 }
+.turnstile-wrap {
+  margin: 4px 0 8px;
+  min-height: 65px;
+}
 .form-submit {
   all: unset;
   cursor: pointer;
