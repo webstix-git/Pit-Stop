@@ -211,7 +211,7 @@ export default function HomePage() {
           <h2>A family shop in&nbsp;Mabel</h2>
           <p>We opened Pit Stop in 2026 so neighbors around Mabel would have one friendly place for the car, the pickup, the side-by-side and the&nbsp;mower.</p>
           <p>We run a small-town shop the way it should feel: honest conversation, careful work and a fair bill. You&apos;re always welcome to stop in with questions. Keeping your equipment ready shouldn&apos;t be a hassle, and we work hard to keep it that&nbsp;way.</p>
-          <p>Not sure if we can help with what you&apos;ve got? Just ask. We&apos;re here for <a href="#services">maintenance and most repair needs</a> when we can take them on, and if we can&apos;t, we&apos;ll tell you straight. We take pride in reliable service and a personal experience that makes looking after your vehicles and equipment a little&nbsp;easier.</p>
+          <p>Not sure if we can help with what you&apos;ve got? Just ask. We&apos;re here for maintenance and most repair needs when we can take them on, and if we can&apos;t, we&apos;ll tell you straight. We take pride in reliable service and a personal experience that makes looking after your vehicles and equipment a little&nbsp;easier.</p>
           <p><a className="btn btn-red" href="#contact">Get in&nbsp;touch</a></p>
         </div>
       </div>
@@ -491,7 +491,7 @@ export default function HomePage() {
         <div className="faq-list">
           <div className="faq-item">
             <h3 className="faq-q">What do you work&nbsp;on?</h3>
-            <p className="faq-a"><a href="#vehicles">Cars, pickups, SUVs, side-by-sides, 4-wheelers and&nbsp;lawnmowers</a>.</p>
+            <p className="faq-a">Cars, pickups, SUVs, side-by-sides, 4-wheelers and&nbsp;lawnmowers.</p>
           </div>
           <div className="faq-item">
             <h3 className="faq-q">What kind of work do you&nbsp;do?</h3>

@@ -52,6 +52,7 @@ function NavItems({
   setServicesOpen,
   linkHref,
   onNavigate,
+  variant = "desktop",
 }: {
   isHome: boolean;
   activeId: string;
@@ -59,7 +60,10 @@ function NavItems({
   setServicesOpen: (open: boolean | ((prev: boolean) => boolean)) => void;
   linkHref: (id: string) => string;
   onNavigate?: () => void;
+  variant?: "desktop" | "mobile";
 }) {
+  const isMobile = variant === "mobile";
+
   return (
     <>
       {NAV.map((item) => {
@@ -69,8 +73,8 @@ function NavItems({
             <div
               key={item.id}
               className={`nav-item has-dropdown${servicesOpen ? " is-open" : ""}${active ? " is-active" : ""}`}
-              onMouseEnter={() => setServicesOpen(true)}
-              onMouseLeave={() => setServicesOpen(false)}
+              onMouseEnter={isMobile ? undefined : () => setServicesOpen(true)}
+              onMouseLeave={isMobile ? undefined : () => setServicesOpen(false)}
             >
               <a
                 href={linkHref(item.id)}
@@ -80,7 +84,7 @@ function NavItems({
                 aria-haspopup="true"
                 aria-expanded={servicesOpen}
                 onClick={(e) => {
-                  if (window.matchMedia("(max-width: 900px)").matches) {
+                  if (isMobile) {
                     e.preventDefault();
                     setServicesOpen((open) => !open);
                   } else {
@@ -265,6 +269,7 @@ export default function Header() {
                 servicesOpen={servicesOpen}
                 setServicesOpen={setServicesOpen}
                 linkHref={linkHref}
+                variant="desktop"
               />
             </nav>
           </div>
@@ -275,7 +280,12 @@ export default function Header() {
             aria-label={menuOpen ? "Close menu" : "Open menu"}
             aria-expanded={menuOpen}
             aria-controls="mobile-nav"
-            onClick={() => setMenuOpen((open) => !open)}
+            onClick={() => {
+              setMenuOpen((open) => {
+                if (open) setServicesOpen(false);
+                return !open;
+              });
+            }}
           >
             <span />
             <span />
@@ -287,7 +297,10 @@ export default function Header() {
       <div
         className={`mobile-nav-backdrop${menuOpen ? " is-open" : ""}`}
         aria-hidden="true"
-        onClick={() => setMenuOpen(false)}
+        onClick={() => {
+          setMenuOpen(false);
+          setServicesOpen(false);
+        }}
       />
       <div
         id="mobile-nav"
@@ -301,7 +314,10 @@ export default function Header() {
               type="button"
               className="mobile-nav-close"
               aria-label="Close menu"
-              onClick={() => setMenuOpen(false)}
+              onClick={() => {
+                setMenuOpen(false);
+                setServicesOpen(false);
+              }}
             >
               <span />
               <span />
@@ -314,7 +330,11 @@ export default function Header() {
               servicesOpen={servicesOpen}
               setServicesOpen={setServicesOpen}
               linkHref={linkHref}
-              onNavigate={() => setMenuOpen(false)}
+              onNavigate={() => {
+                setMenuOpen(false);
+                setServicesOpen(false);
+              }}
+              variant="mobile"
             />
           </nav>
           <a className="header-call mobile-nav-call" href="tel:5074935222">

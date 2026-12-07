@@ -1926,14 +1926,22 @@ h3 {
   .mobile-nav-links .nav-item > a.is-active::after {
     display: none;
   }
-  .mobile-nav-links .nav-dropdown {
+  .mobile-nav-links .nav-dropdown,
+  .mobile-nav-links .nav-item:hover .nav-dropdown {
     position: static;
     display: none;
     min-width: 0;
     padding: 0 0 8px;
   }
-  .mobile-nav-links .nav-item.is-open .nav-dropdown {
+  .mobile-nav-links .nav-item.is-open .nav-dropdown,
+  .mobile-nav-links .nav-item.is-open:hover .nav-dropdown {
     display: flex;
+  }
+  .mobile-nav-links .nav-item:hover .nav-caret {
+    transform: none;
+  }
+  .mobile-nav-links .nav-item.is-open .nav-caret {
+    transform: rotate(180deg);
   }
   .mobile-nav-links .nav-dropdown-panel {
     box-shadow: none;
