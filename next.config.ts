@@ -43,58 +43,6 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/sitemap.xml",
-        headers: [
-          {
-            key: "Content-Type",
-            value: "application/xml; charset=utf-8",
-          },
-          {
-            key: "Cache-Control",
-            value: "no-store",
-          },
-        ],
-      },
-      {
-        source: "/sitemap-gsc.xml",
-        headers: [
-          {
-            key: "Content-Type",
-            value: "application/xml; charset=utf-8",
-          },
-          {
-            key: "Cache-Control",
-            value: "no-store",
-          },
-        ],
-      },
-      {
-        source: "/scs.xml",
-        headers: [
-          {
-            key: "Content-Type",
-            value: "application/xml; charset=utf-8",
-          },
-          {
-            key: "Cache-Control",
-            value: "no-store",
-          },
-        ],
-      },
-      {
-        source: "/google-sitemap.xml",
-        headers: [
-          {
-            key: "Content-Type",
-            value: "application/xml; charset=utf-8",
-          },
-          {
-            key: "Cache-Control",
-            value: "no-store",
-          },
-        ],
-      },
-      {
         source: "/robots.txt",
         headers: [
           {
@@ -103,7 +51,7 @@ const nextConfig: NextConfig = {
           },
           {
             key: "Cache-Control",
-            value: "no-store",
+            value: "public, max-age=3600",
           },
         ],
       },
