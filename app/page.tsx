@@ -6,12 +6,17 @@ import { faqSchema, webPageSchema } from "@/lib/schema";
 import { buildPageMetadata } from "@/lib/seo";
 import { pages } from "@/lib/site";
 
-export const metadata = buildPageMetadata({
-  title: pages.home.title,
-  description: pages.home.description,
-  path: pages.home.path,
-  absoluteTitle: true,
-});
+export const metadata = {
+  ...buildPageMetadata({
+    title: pages.home.title,
+    description: pages.home.description,
+    path: pages.home.path,
+    absoluteTitle: true,
+  }),
+  verification: {
+    google: "gE_hDtlMbGw2tT2aMSRlVnkwyWXT7P0HLn2ZICTTYPA",
+  },
+};
 
 export default function HomePage() {
   return (
