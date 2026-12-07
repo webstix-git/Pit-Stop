@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import IconSprites from "@/components/IconSprites";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -7,6 +8,8 @@ import JsonLd from "@/components/JsonLd";
 import { organizationSchema, websiteSchema } from "@/lib/schema";
 import { absoluteUrl, pages, site } from "@/lib/site";
 import "./globals.css";
+
+const GTM_ID = "GTM-PQ6XWCP3";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -63,12 +66,11 @@ export const metadata: Metadata = {
     images: [site.ogImage],
   },
   robots: {
-    index: false,
-    follow: false,
+    index: true,
+    follow: true,
     googleBot: {
-      index: false,
-      follow: false,
-      noimageindex: true,
+      index: true,
+      follow: true,
     },
   },
   appleWebApp: {
@@ -85,6 +87,17 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
+        <Script
+          src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`}
+          strategy="afterInteractive"
+        />
+        <Script id="gtm-datalayer" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+          `}
+        </Script>
         <JsonLd data={[organizationSchema(), websiteSchema()]} />
         <IconSprites />
         <Header />

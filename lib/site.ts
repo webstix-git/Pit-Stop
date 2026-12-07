@@ -38,13 +38,13 @@ export const pages = {
     path: "/",
     title: "Pit Stop | Oil Changes, Tires & Brakes in Mabel, MN",
     description:
-      "Family shop in Mabel, MN for oil changes, tire repairs, brake work, and maintenance on cars, pickups, SUVs, UTVs, 4-wheelers, and lawnmowers. Call 507-493-5222.",
+      "Family-owned auto shop in Mabel, MN. Oil changes, tire repairs, brake work, and maintenance for cars, pickups, SUVs, side-by-sides, 4-wheelers, and lawnmowers. Call 507-493-5222.",
   },
   privacyPolicy: {
     path: "/privacy-policy",
     title: "Privacy Policy",
     description:
-      "How Pit Stop LLC in Mabel, MN collects, uses, and protects your information when you visit our website, contact us, or request automotive service.",
+      "Learn how Pit Stop LLC in Mabel, MN collects, uses, and protects your information when you visit our site, call us, or request service.",
   },
   aiPolicy: {
     path: "/ai-policy",
@@ -56,24 +56,24 @@ export const pages = {
     path: "/ai-readiness-service-index",
     title: "AI Readiness Service Index",
     description:
-      "Plain facts about Pit Stop LLC in Mabel, MN—services, hours, location, payment options, and how to contact the shop.",
+      "Clear facts about Pit Stop LLC in Mabel, MN: services, hours, location, payment options, and how to reach the shop.",
   },
   thankYou: {
     path: "/thank-you",
     title: "Thank You",
     description:
-      "Thanks for contacting Pit Stop in Mabel, MN. We received your message and will get back to you as soon as we can.",
+      "Thanks for contacting Pit Stop in Mabel, MN. We received your message and will get back to you soon.",
   },
   notFound: {
     title: "Page Not Found",
     description:
-      "The page you requested is unavailable or may have moved. Browse Pit Stop pages and services in Mabel, MN to continue.",
+      "That page is unavailable or may have moved. Browse Pit Stop pages and services in Mabel, MN to keep going.",
   },
   siteMap: {
     path: "/site-map",
     title: "Site Map",
     description:
-      "Browse all Pit Stop pages and services in Mabel, MN—home, services, about, FAQ, contact, and more.",
+      "Find every Pit Stop page and service in Mabel, MN—home, services, about, FAQ, contact, and more.",
   },
 } as const;
 

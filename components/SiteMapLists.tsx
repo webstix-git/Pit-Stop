@@ -47,7 +47,7 @@ export default function SiteMapLists() {
       <h2>Services</h2>
       <ul className="sitemap-list">
         <li>
-          <a href="/#service-tires">Tires</a>
+          <a href="/#service-tires">Tire repair</a>
         </li>
         <li>
           <a href="/#service-oil">Oil changes</a>
@@ -57,6 +57,9 @@ export default function SiteMapLists() {
         </li>
         <li>
           <a href="/#service-maintenance">Maintenance</a>
+        </li>
+        <li>
+          <a href="/#vehicles">Vehicles and equipment we service</a>
         </li>
       </ul>
     </>

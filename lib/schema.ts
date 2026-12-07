@@ -9,6 +9,33 @@ const postalAddress = {
   addressCountry: site.address.country,
 };
 
+const serviceOffers = [
+  {
+    name: "Tire Repair",
+    url: absoluteUrl("/#service-tires"),
+    description:
+      "Tire patching and repair for cars, pickups, SUVs, side-by-sides, and 4-wheelers.",
+  },
+  {
+    name: "Oil Change",
+    url: absoluteUrl("/#service-oil"),
+    description:
+      "Routine oil changes for vehicles, side-by-sides, 4-wheelers, and lawnmowers.",
+  },
+  {
+    name: "Brake Work",
+    url: absoluteUrl("/#service-brakes"),
+    description:
+      "Brake inspection and repair for cars, trucks, and UTVs.",
+  },
+  {
+    name: "Maintenance",
+    url: absoluteUrl("/#service-maintenance"),
+    description:
+      "Filters, fluids, belts, and everyday maintenance to keep equipment running smoothly.",
+  },
+] as const;
+
 export function organizationSchema() {
   return {
     "@context": "https://schema.org",
@@ -30,6 +57,7 @@ export function organizationSchema() {
       latitude: site.geo.latitude,
       longitude: site.geo.longitude,
     },
+    hasMap: site.sameAs[1],
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
@@ -49,6 +77,32 @@ export function organizationSchema() {
     sameAs: [...site.sameAs],
     paymentAccepted: "Cash, Check, Credit Card, Debit Card, Venmo",
     currenciesAccepted: "USD",
+    knowsAbout: [
+      "Oil changes",
+      "Tire repair",
+      "Brake work",
+      "Vehicle maintenance",
+      "UTV service",
+      "Lawnmower maintenance",
+    ],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Pit Stop services",
+      itemListElement: serviceOffers.map((service) => ({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: service.name,
+          description: service.description,
+          url: service.url,
+          provider: { "@id": `${absoluteUrl("/")}#business` },
+          areaServed: {
+            "@type": "City",
+            name: "Mabel",
+          },
+        },
+      })),
+    },
   };
 }
 

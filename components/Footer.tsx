@@ -8,12 +8,12 @@ export default function Footer() {
         <div className="footer-grid">
           <div className="footer-brand">
             <a href="/#top" aria-label="Pit Stop home">
-              <Image src="/assets/logo.png" alt="Pit Stop logo" width={200} height={200} />
+              <Image src="/assets/logo.png" alt="Pit Stop logo" width={200} height={200} quality={85} />
             </a>
           </div>
 
           <div className="footer-col footer-col-contact">
-            <h4>Contact</h4>
+            <p className="footer-heading">Contact</p>
             <div className="footer-contact-list">
               <a className="phone-link" href="tel:5074935222">
                 <svg className="icon" aria-hidden="true">
@@ -46,13 +46,25 @@ export default function Footer() {
           </div>
 
           <div className="footer-col footer-col-links">
-            <h4>Quick links</h4>
+            <p className="footer-heading">Quick links</p>
             <ul>
               <li>
                 <a href="/#vehicles">What We Service</a>
               </li>
               <li>
                 <a href="/#services">Services</a>
+              </li>
+              <li>
+                <a href="/#service-tires">Tires</a>
+              </li>
+              <li>
+                <a href="/#service-oil">Oil Changes</a>
+              </li>
+              <li>
+                <a href="/#service-brakes">Brake Work</a>
+              </li>
+              <li>
+                <a href="/#service-maintenance">Maintenance</a>
               </li>
               <li>
                 <a href="/#why">Why Us</a>

@@ -249,7 +249,7 @@ export default function Header() {
         </div>
         <div className="container header-inner">
           <a href={linkHref("top")} className="logo-link">
-            <Image src="/assets/logo.png" alt="Pit Stop logo" width={200} height={200} priority />
+            <Image src="/assets/logo.png" alt="Pit Stop logo" width={200} height={200} priority quality={85} />
           </a>
 
           <div className="header-main">
