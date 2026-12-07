@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next";
-import { absoluteUrl, site } from "@/lib/site";
 
 export default function robots(): MetadataRoute.Robots {
   return {
@@ -10,7 +9,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/thank-you", "/api/"],
       },
     ],
-    sitemap: absoluteUrl("/sitemap.xml"),
-    host: site.url,
+    sitemap: "https://www.mablepitstop.com/sitemap.xml",
+    host: "www.mablepitstop.com",
   };
 }
