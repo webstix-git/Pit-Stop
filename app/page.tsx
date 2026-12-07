@@ -39,7 +39,8 @@ export default function HomePage() {
         alt="Pit Stop shop exterior at 102 W Prairie Ave., Mabel, MN"
         fill
         priority
-        quality={80}
+        fetchPriority="high"
+        quality={65}
         sizes="100vw"
       />
       <div className="hero-grad-y" aria-hidden="true"></div>
@@ -76,37 +77,37 @@ export default function HomePage() {
         </div>
         <div className="vehicles-grid">
           <a className="vehicle-card" href="#services">
-            <Image src="/assets/cars.jpg" alt="Cars lined up at a service lot" fill sizes="(max-width: 900px) 50vw, 33vw" quality={75} />
+            <Image src="/assets/cars.jpg" alt="Cars lined up at a service lot" fill sizes="(max-width: 900px) 50vw, 33vw" quality={60} loading="lazy" />
             <div className="vehicle-label">
               <span className="vehicle-name">Cars</span>
             </div>
           </a>
           <a className="vehicle-card" href="#services">
-            <Image src="/assets/pickups.jpg" alt="White pickup truck ready for service" fill sizes="(max-width: 900px) 50vw, 33vw" quality={75} />
+            <Image src="/assets/pickups.jpg" alt="White pickup truck ready for service" fill sizes="(max-width: 900px) 50vw, 33vw" quality={60} loading="lazy" />
             <div className="vehicle-label">
               <span className="vehicle-name">Pickups</span>
             </div>
           </a>
           <a className="vehicle-card" href="#services">
-            <Image src="/assets/suvs.jpg" alt="Blue SUV parked outdoors" fill sizes="(max-width: 900px) 50vw, 33vw" quality={75} />
+            <Image src="/assets/suvs.jpg" alt="Blue SUV parked outdoors" fill sizes="(max-width: 900px) 50vw, 33vw" quality={60} loading="lazy" />
             <div className="vehicle-label">
               <span className="vehicle-name">SUVs</span>
             </div>
           </a>
           <a className="vehicle-card" href="#services">
-            <Image src="/assets/utv.jpg" alt="Blue Polaris Ranger side-by-side" fill sizes="(max-width: 900px) 50vw, 33vw" quality={75} />
+            <Image src="/assets/utv.jpg" alt="Blue Polaris Ranger side-by-side" fill sizes="(max-width: 900px) 50vw, 33vw" quality={60} loading="lazy" />
             <div className="vehicle-label">
               <span className="vehicle-name">Side-by-sides</span>
             </div>
           </a>
           <a className="vehicle-card" href="#services">
-            <Image src="/assets/4-wheelers.jpg" alt="Red 4-wheelers on sand" fill sizes="(max-width: 900px) 50vw, 33vw" quality={75} />
+            <Image src="/assets/4-wheelers.jpg" alt="Red 4-wheelers on sand" fill sizes="(max-width: 900px) 50vw, 33vw" quality={60} loading="lazy" />
             <div className="vehicle-label">
               <span className="vehicle-name">4-wheelers</span>
             </div>
           </a>
           <a className="vehicle-card" href="#services">
-            <Image src="/assets/lawnmowers.jpg" alt="Riding lawnmower on a grassy field" fill sizes="(max-width: 900px) 50vw, 33vw" quality={75} />
+            <Image src="/assets/lawnmowers.jpg" alt="Riding lawnmower on a grassy field" fill sizes="(max-width: 900px) 50vw, 33vw" quality={60} loading="lazy" />
             <div className="vehicle-label">
               <span className="vehicle-name">Lawnmowers</span>
             </div>
@@ -127,7 +128,7 @@ export default function HomePage() {
         <div className="services-grid">
           <article className="service-card" id="service-tires">
             <div className="service-media">
-              <Image src="/assets/car-tire.jpg" alt="Mechanic handling a car tire at Pit Stop" fill sizes="(max-width: 900px) 100vw, 25vw" quality={75} />
+              <Image src="/assets/car-tire.jpg" alt="Mechanic handling a car tire at Pit Stop" fill sizes="(max-width: 900px) 100vw, 25vw" quality={60} loading="lazy" />
             </div>
             <div className="service-body">
               <div className="service-top">
@@ -141,7 +142,7 @@ export default function HomePage() {
           </article>
           <article className="service-card" id="service-oil">
             <div className="service-media">
-              <Image src="/assets/oil-change.jpg" alt="Mechanic pouring fresh oil during an oil change" fill sizes="(max-width: 900px) 100vw, 25vw" quality={75} />
+              <Image src="/assets/oil-change.jpg" alt="Mechanic pouring fresh oil during an oil change" fill sizes="(max-width: 900px) 100vw, 25vw" quality={60} loading="lazy" />
             </div>
             <div className="service-body">
               <div className="service-top">
@@ -155,7 +156,7 @@ export default function HomePage() {
           </article>
           <article className="service-card" id="service-brakes">
             <div className="service-media">
-              <Image src="/assets/brake-work.jpg" alt="Mechanic installing a brake caliper" fill sizes="(max-width: 900px) 100vw, 25vw" quality={75} />
+              <Image src="/assets/brake-work.jpg" alt="Mechanic installing a brake caliper" fill sizes="(max-width: 900px) 100vw, 25vw" quality={60} loading="lazy" />
             </div>
             <div className="service-body">
               <div className="service-top">
@@ -169,7 +170,7 @@ export default function HomePage() {
           </article>
           <article className="service-card" id="service-maintenance">
             <div className="service-media">
-              <Image src="/assets/maintenance.jpg" alt="Mechanic performing maintenance under the hood" fill sizes="(max-width: 900px) 100vw, 25vw" quality={75} />
+              <Image src="/assets/maintenance.jpg" alt="Mechanic performing maintenance under the hood" fill sizes="(max-width: 900px) 100vw, 25vw" quality={60} loading="lazy" />
             </div>
             <div className="service-body">
               <div className="service-top">
@@ -214,8 +215,8 @@ export default function HomePage() {
       <div className="container about-grid">
         <div className="about-photo-wrap">
           <div className="about-corner" aria-hidden="true"></div>
-          <Image className="about-photo" src="/assets/family.jpg" alt="The family behind Pit Stop in Mabel, MN" width={560} height={700} sizes="(max-width: 900px) 100vw, 560px" quality={75} />
-          <Image className="about-photo-secondary" src="/assets/kaiser.jpg" alt="Lifted GMC Sierra at Pit Stop" width={560} height={350} sizes="(max-width: 900px) 100vw, 560px" quality={75} />
+          <Image className="about-photo" src="/assets/family.jpg" alt="The family behind Pit Stop in Mabel, MN" width={560} height={700} sizes="(max-width: 900px) 100vw, 560px" quality={60} loading="lazy" />
+          <Image className="about-photo-secondary" src="/assets/kaiser.jpg" alt="Lifted GMC Sierra at Pit Stop" width={560} height={350} sizes="(max-width: 900px) 100vw, 560px" quality={60} loading="lazy" />
           <div className="about-badge">
             <span>Established</span>
             <span>2026</span>
@@ -431,7 +432,8 @@ export default function HomePage() {
             src="https://www.google.com/maps?q=102+W+Prairie+Ave,+Mabel,+MN+55954&z=15&output=embed"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            allowFullScreen></iframe>
+            allowFullScreen
+          />
         </div>
       </div>
     </section>
@@ -501,7 +503,8 @@ export default function HomePage() {
             width={420}
             height={280}
             sizes="(max-width: 900px) 100vw, 420px"
-            quality={75}
+            quality={60}
+            loading="lazy"
           />
         </div>
         <div className="faq-list">

@@ -8,7 +8,14 @@ export default function Footer() {
         <div className="footer-grid">
           <div className="footer-brand">
             <a href="/#top" aria-label="Pit Stop home">
-              <Image src="/assets/logo.png" alt="Pit Stop logo" width={200} height={200} quality={85} />
+              <Image
+                src="/assets/logo.png"
+                alt="Pit Stop logo"
+                width={120}
+                height={120}
+                quality={70}
+                sizes="120px"
+              />
             </a>
           </div>
 

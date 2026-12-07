@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 import IconSprites from "@/components/IconSprites";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollTop from "@/components/ScrollTop";
 import JsonLd from "@/components/JsonLd";
+import GoogleTag from "@/components/GoogleTag";
 import { organizationSchema, websiteSchema } from "@/lib/schema";
 import { absoluteUrl, pages, site } from "@/lib/site";
 import "./globals.css";
-
-const GTM_ID = "GTM-PQ6XWCP3";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -86,18 +84,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>
-        <Script
-          src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`}
-          strategy="afterInteractive"
+      <head>
+        <link
+          rel="preload"
+          href="/assets/archivo-latin.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
         />
-        <Script id="gtm-datalayer" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-          `}
-        </Script>
+      </head>
+      <body>
+        <GoogleTag />
         <JsonLd data={[organizationSchema(), websiteSchema()]} />
         <IconSprites />
         <Header />

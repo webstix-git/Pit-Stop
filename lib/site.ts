@@ -1,6 +1,4 @@
-export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-  "https://www.mablepitstop.com";
+export const SITE_URL = "https://www.mablepitstop.com";
 
 export const site = {
   name: "Pit Stop",
