@@ -66,6 +66,32 @@ const nextConfig: NextConfig = {
           },
         ],
       },
+      {
+        source: "/google-sitemap.xml",
+        headers: [
+          {
+            key: "Content-Type",
+            value: "text/xml; charset=utf-8",
+          },
+          {
+            key: "Cache-Control",
+            value: "public, max-age=0, must-revalidate",
+          },
+        ],
+      },
+      {
+        source: "/api/sitemap",
+        headers: [
+          {
+            key: "Content-Type",
+            value: "text/xml; charset=utf-8",
+          },
+          {
+            key: "Cache-Control",
+            value: "public, max-age=0, must-revalidate",
+          },
+        ],
+      },
     ];
   },
   async redirects() {
@@ -84,6 +110,14 @@ const nextConfig: NextConfig = {
         source: "/sitemap",
         destination: "/sitemap.xml",
         permanent: true,
+      },
+    ];
+  },
+  async rewrites() {
+    return [
+      {
+        source: "/google-sitemap.xml",
+        destination: "/api/sitemap",
       },
     ];
   },
