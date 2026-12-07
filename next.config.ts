@@ -11,7 +11,9 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
-        source: "/:path*",
+        // Apply security headers to app pages, not sitemap/robots
+        source:
+          "/:path((?!sitemap\\.xml|sitemap-gsc\\.xml|google-sitemap\\.xml|scs\\.xml|robots\\.txt).*)",
         headers: [
           {
             key: "Strict-Transport-Security",
@@ -49,7 +51,46 @@ const nextConfig: NextConfig = {
           },
           {
             key: "Cache-Control",
-            value: "public, max-age=0, must-revalidate",
+            value: "no-store",
+          },
+        ],
+      },
+      {
+        source: "/sitemap-gsc.xml",
+        headers: [
+          {
+            key: "Content-Type",
+            value: "application/xml; charset=utf-8",
+          },
+          {
+            key: "Cache-Control",
+            value: "no-store",
+          },
+        ],
+      },
+      {
+        source: "/scs.xml",
+        headers: [
+          {
+            key: "Content-Type",
+            value: "application/xml; charset=utf-8",
+          },
+          {
+            key: "Cache-Control",
+            value: "no-store",
+          },
+        ],
+      },
+      {
+        source: "/google-sitemap.xml",
+        headers: [
+          {
+            key: "Content-Type",
+            value: "application/xml; charset=utf-8",
+          },
+          {
+            key: "Cache-Control",
+            value: "no-store",
           },
         ],
       },
@@ -62,33 +103,7 @@ const nextConfig: NextConfig = {
           },
           {
             key: "Cache-Control",
-            value: "public, max-age=0, must-revalidate",
-          },
-        ],
-      },
-      {
-        source: "/google-sitemap.xml",
-        headers: [
-          {
-            key: "Content-Type",
-            value: "text/xml; charset=utf-8",
-          },
-          {
-            key: "Cache-Control",
-            value: "public, max-age=0, must-revalidate",
-          },
-        ],
-      },
-      {
-        source: "/api/sitemap",
-        headers: [
-          {
-            key: "Content-Type",
-            value: "text/xml; charset=utf-8",
-          },
-          {
-            key: "Cache-Control",
-            value: "public, max-age=0, must-revalidate",
+            value: "no-store",
           },
         ],
       },
@@ -110,14 +125,6 @@ const nextConfig: NextConfig = {
         source: "/sitemap",
         destination: "/sitemap.xml",
         permanent: true,
-      },
-    ];
-  },
-  async rewrites() {
-    return [
-      {
-        source: "/google-sitemap.xml",
-        destination: "/api/sitemap",
       },
     ];
   },

@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.mablepitstop.com/google-sitemap.xml
+Sitemap: https://www.mablepitstop.com/scs.xml
 Sitemap: https://www.mablepitstop.com/sitemap.xml
