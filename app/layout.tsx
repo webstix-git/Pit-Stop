@@ -94,7 +94,7 @@ export default function RootLayout({
         />
         <script
           defer
-          data-site="11e7f1bdd3034b24"
+          data-site="3ede0f67df404839"
           data-endpoint="https://ywwxvriolxwuqcwjaluh.supabase.co/functions/v1/track-event"
           src="https://midwestfamilyportal.com/track.js"
         />
